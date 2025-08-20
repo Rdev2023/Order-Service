@@ -5,6 +5,7 @@ import lombok.*;
 
 @Entity
 @Data
+@Table(name = "orders_table")
 @AllArgsConstructor
 @NoArgsConstructor
 @Getter

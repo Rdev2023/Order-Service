@@ -25,7 +25,7 @@ public class OrderService {
     public Order save(Order order) {
         // Fetch product info before saving order
         ProductResponse product = productClient.getProductById(order.getProductId());
-        System.out.println("Ordering product: " + product.getName() + " for $" + product.getPrice());
+        System.out.println("Ordering product: " + product.getName() + " for $" + product.getPrice() + " quantity:" + order.getQuantity());
         return repository.save(order);
     }
 }
